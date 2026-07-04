@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #e2e2e2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box{
+    background: #f1f1f1;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 450px;
+}
+.box h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#form{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.list{
+    width: 300px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding-left: 10px;
+}
+
+.addTask{
+    width: 80px;
+    height: 40px;
+    border: none;
+    color: aliceblue;
+    background: green;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.addTask:hover{
+    cursor: pointer;
+    box-shadow: 1px 1px 7px rgb(0, 105, 0);
+    transition: 0.5s ease-in;
+}
+
+.remove{
+    width: 80px;
+    padding: 8px;
+    background: red;
+    color: ghostwhite;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.remove:hover{
+    cursor: pointer;
+    box-shadow: 1px 1px 7px rgb(221, 0, 0);
+    transition: 0.5s ease-in;
+}
+
+.addList{
+    list-style-type: none;
+    padding: 10px;
+    margin: 5px 0px ;
+    border-bottom: 1px solid gainsboro;
+    border-radius: 10px;
+    max-width: 450px;
+    overflow: hidden;
+    display: flex;
+    flex: 100px ;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
